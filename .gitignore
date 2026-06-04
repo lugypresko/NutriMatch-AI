@@ -1,0 +1,8 @@
+.next/
+node_modules/
+.playwright-cli/
+output/
+dev.out.log
+dev.err.log
+data/*.json
+!.gitkeep
